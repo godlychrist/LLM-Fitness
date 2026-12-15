@@ -1,0 +1,79 @@
+# Entornos y cachés de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.ipython/
+
+# Configuración privada y claves
+.env
+.env.*
+!.env.example
+.envrc
+secrets/
+credentials/
+credentials*.json
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+.pgpass
+pgpass.conf
+
+# Historial personal y exportaciones locales
+private/
+personal/
+data/raw/
+data/staging/
+data/processed/
+exports/
+[hH]evy*.csv
+[hH]evy*.zip
+workout_data*.csv
+workouts*.csv
+# Ejemplos revisados en rutas públicas
+!data/examples/**/*.csv
+!data/synthetic/**/*.csv
+
+# Bases locales y respaldos
+backups/
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.dump.sql
+*.backup.sql
+*.sqlite*
+*.db
+
+# Artefactos pesados
+models/trained/
+checkpoints/
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.gguf
+
+# Temporales del sistema y aplicaciones
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.swp
+*.log
+.cache/
+tmp/
+.pbi/localSettings.json
+.pbi/cache.abf
